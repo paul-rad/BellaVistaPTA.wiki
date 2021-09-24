@@ -4,13 +4,15 @@
 
 - Paul Radcliffe
 - Cathy Bishop
-- Alita Sanches
+- 
 
 ## Agenda ##
 
 - T Shirts
+- PTA Memberships / random emails
 - Halloween
 - Future events
+- SSC
 - Next meeting
   - visibility
   - time / date
